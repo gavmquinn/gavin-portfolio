@@ -677,6 +677,12 @@ nav .wrap{
 .project-visual + .project-shots{margin-top:16px;}
 .spec-link{color:var(--amber); text-decoration:none;}
 .spec-link:hover{text-decoration:underline;}
+.store-badges{display:flex; flex-wrap:wrap; align-items:center; gap:12px;}
+.store-badge{display:inline-flex; line-height:0; border-radius:8px; transition:opacity .15s;}
+.store-badge:hover{opacity:.85;}
+.store-badge img{display:block; height:40px; width:auto;}
+/* Google's PNG includes built-in transparent padding; scale it so the visible badge matches Apple's 40px */
+.store-badge-google img{height:60px; margin:-10px -10px;}
 .project-shots{
   display:grid;
   grid-template-columns:repeat(var(--cols, 6), 1fr);
