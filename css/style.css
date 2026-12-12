@@ -203,7 +203,7 @@ nav .wrap{
   border-bottom:1px solid var(--line);
   padding-bottom:24px;
 }
-.section-head h2{font-size:32px; color:var(--paper);}
+.section-head h1,.section-head h2{font-size:32px; color:var(--paper);}
 .section-num{
   font-family:'IBM Plex Mono',monospace;
   color:var(--teal);
